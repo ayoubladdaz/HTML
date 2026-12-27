@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKRILEX.com</title>
+    <style type="text/css">
+        header{
+            background: linear-gradient(0deg, #9FB3A6 0%, #233329 38%, #6D8F6B 100%);
+
+            border-radius: 0 0 20px 20px;
+            color: #E8F1EC;
+        }
+          body{
+            margin: 0;
+            background-color: #E3ECE6;
+        }
+        #lm3lomat{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            flex-wrap: wrap;
+        }
+        #logo{
+            display: flex;
+            align-items: center;
+            
+        }
+        #links a{
+            padding: 8px 35px;
+            text-decoration: none;
+            font-size: 20px;
+            border-radius: 20px;
+            font-family: cursive;
+            color: rgb(204, 203, 203);
+            transition: background-color 0.5s ease, transform 0.5s ease;
+
+        }
+        #links a:hover{
+            background-color:rgb(111, 182, 4);
+            color: white;
+        }
+        #tswira img{
+            border-radius: 30px;
+            width: 700px;
+            box-shadow: 0 18px 40px rgb(207, 207, 207);
+        }
+
+        #sf7a{
+            display: flex;
+            justify-content:space-between;
+            align-items:center;
+            padding: 80px 200px;
+            border-radius: 0 0 50px 50px;
+            color: #1f2937;
+            flex-wrap: wrap;
+        }
+
+        #l3anawin{
+            width: 500px;
+                }
+
+        #l3anawin span{
+            font-size: 27px;
+            font-weight: 300;
+            color: #57534e;
+        }
+
+        #l3anawin h1{
+            font-size: 35px;
+            font-weight:900;
+            color: #1c1917;
+        }
+
+        #l3anawin p{
+            font-size: 20px;
+            font-style: italic;
+            color: #292524;
+        }
+
+        #logo img{
+            width: 220px;
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.85))
+            drop-shadow(0 0 18px rgba(110, 231, 183, 0.35));
+        }
+        #l3anawin button {
+            background-color: green;
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            padding: 12px 30px;
+            font-size: 18px;
+            font-family: cursive;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background-color 0.25s ease, transform 0.2s ease;
+        
+        }
+
+        #l3anawin button:hover {
+        background-color: rgb(111, 182, 4);
+        transform: scale(1.2);
+        color: white;
+        }
+        main{
+            background-color: #E3ECE6;
+            border-radius: 0 0 20px 20px;
+            padding: 120px 40px;
+            
+        }
+        .pc2 img{
+            width: 270px;
+            border: 1px solid black;
+            box-shadow: 4px 4px 5px 5px gray;
+            border-radius: 20px;
+        }
+        .pc2 p{
+            font-size: 20px;
+            width: 270px;
+            text-align: center;
+        }
+        main .pc1{
+            background-color: rgba(255, 255, 255, 0.96);
+            border: 2px solid rgba(32, 68, 47, 0.35);
+            width: 300px;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+            height: 520px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        main .pc1:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 18px 36px rgba(32, 68, 47, 0.28);
+            border-color: rgb(111, 182, 4);
+        }
+        .flex p{
+             font-size: 25px;
+            width: 270px;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .pc2{
+            position: relative;
+            bottom: 20px;
+            left: 15px;
+        }
+        .flex{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 50px 0;
+            flex-wrap: wrap;
+        }
+        .h11{
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            margin: 0 auto 45px;
+            padding: 12px 26px;
+            border-radius: 16px;
+            background: linear-gradient(90deg, #20442F 0%, #2B4235 65%, #3A5C46 100%);
+            color: #EEF5F0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            box-shadow: 0 10px 24px rgba(32, 68, 47, 0.22);
+            border-left: 6px solid rgb(111, 182, 4);
+        }
+        .titre-cart{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 20px;
+            font-weight: 800;
+            color: #20442F;
+            text-align: center;
+            margin: 5px 0 15px 0;
+            padding-bottom: 10px;
+            width: 100%;
+            border-bottom: 3px solid rgb(111, 182, 4);
+            min-height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .disc-cart{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #4b5563;
+            text-align: center;
+            margin-top: 15px;
+            padding: 0 8px;
+        }
+        .part4{
+            padding: 30px 50px;
+            margin-top: 150px;
+            border-radius: 30px 30px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1c1917;
+            color: #ffffff;
+            flex-wrap: wrap;
+
+        }
+        .part4-img img{
+            width: 200px;
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.85))
+            drop-shadow(0 0 18px rgba(110, 231, 183, 0.35));
+
+        }
+        .part4-h1 h1{
+            font-family: cursive,sans-serif;
+
+        }
+        .h11 {
+             scroll-margin-top: 35px;
+        }
+        .top-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: #20442F;
+            color: #EEF5F0;
+            border: 2px solid rgb(111, 182, 4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 22px;
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+            transition: transform 0.25s ease, background-color 0.25s ease;
+        }
+
+        .top-btn:hover {
+            background: rgb(111, 182, 4);
+            color: #ffffff;
+            transform: translateY(-4px);
+        }
+         .pc4 img{
+            width: 300px;
+            border: 1px solid black;
+            box-shadow: 4px 4px 5px 5px gray;
+            border-radius: 20px;
+        }
+        .pc4{
+            display: flex;
+            align-items: center;
+            border: 1px solid black;
+            padding: 10px 0 30px 20px;
+            border-radius: 20px;
+            box-shadow: 4px 4px 5px 5px rgb(86, 87, 86);
+        }
+        .pc4 p{
+            font-size: 25px;
+            width: 1430px;
+            text-align: center;
+            padding-left: 50px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            opacity: 0.8;
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.75;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .disc-cart2{
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+     <header>
+        <div id="lm3lomat">
+            <div id="logo">
+            <img src="sk.webp"/>
+            </div>
+            <div id="links">
+                <a href="#abc">Energy & Fuel</a>
+                <a href="#def">Digital</a>
+                <a href="#jhi">Sustainability</a>
+                <a href="#gkl">Safety</a>
+                <a href="#mno">Localisation</a>
+            </div>
+        </div>
+        <div id="sf7a">
+            <div id="l3anawin">
+                <span style="color: rgb(185, 185, 185);font-size: 30px;">Welcome to SKRILEX</span>
+                <h1 style="color: rgb(185, 185, 185);font-size: 40px;">NEXT-GEN ENERGY HUB!</h1>
+                <p style="color: rgb(204, 203, 203);opacity: 0.7;">Discover our next-generation power station, combining fast charging, intelligent automation, and sustainable solutions for everyday life..</p>
+                <a href="#abc">
+                    <button>View All!</button>
+                </a>    
+            </div>
+            <div id="tswira">
+                <img src="bc12.jpeg"/>
+            </div>
+        </div>
+    </header>
+    <main>
+        <h1 class="h11" id="abc">1. Energy and fuel supply services</h1>
+        <div class="flex">
+            <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">1.Refueling Fuel</p>
+                    <img src="pc1.jpg"/>
+                    <p class="disc-cart"> supply for vehicles and motorcycles is provided via two independent pumps.</p>
+                </div>
+            </div>
+             <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">2. Charging electric bicycles</p>
+                    <img style="height: 200px;" src="pc2.jpg"/>
+                    <p class="disc-cart">Providing a charging service for electric bike batteries.</p>
+                </div>
+            </div>
+            <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">3. Electric Vehicle Charging</p>
+                    <img src="pc3.jpg"/>
+                    <p class="disc-cart">The possibility of providing a charging point for electric vehicles, should this be incorporated into the final design.</p>
+                </div>
+            </div>
+        </div>
+        <h1 style="margin-top: 120px;" class="h11" id="def">2. Digital and Automated Services</h1>
+        <div class="flex">
+            <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">1. Interactive touchscreen</p>
+                    <img src="pc11.jpg"/>
+                    <p class="disc-cart">Selecting the type of service and quantity, and monitoring the energy supply process.</p>
+                </div>
+            </div>
+             <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">2. Electronic Payment</p>
+                    <img src="pc12.jpg"/>
+                    <p class="disc-cart">Payment via bank card or supported electronic payment methods.</p>
+                </div>
+            </div>
+            <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">3. Display operation information</p>
+                    <img src="pc13.jpg"/>
+                    <p class="disc-cart">Display the amount of fuel or energy consumed and the total cost.</p>
+                </div>
+            </div>
+             <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">4. Invoicing</p>
+                    <img src="pc14.jpg"/>
+                    <p class="disc-cart">Providing an electronic or printed receipt upon completion of the transaction.</p>
+                </div>
+            </div>
+        </div>
+        <h1 style="margin-top: 120px;" class="h11" id="jhi">3. Renewable Energy and Sustainability</h1>
+        <div class="flex">
+            <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">1. Solar panels</p>
+                    <img src="pc21.jpg"/>
+                    <p class="disc-cart">Harnessing solar energy to generate the electricity required for some of the facility's equipment.</p>
+                </div>
+            </div>
+             <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">2. Energy Storage</p>
+                    <img src="pc22.jpg"/>
+                    <p class="disc-cart">The option to add batteries to store the electricity generated during the day for later use.</p>
+                </div>
+            </div>
+            <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">3. Energy Management</p>
+                    <img src="pc23.jpg"/>
+                    <p class="disc-cart">A system for monitoring energy production, consumption, and distribution among the facility’s equipment.</p>
+                </div>
+            </div>
+        </div>
+        <h1 style="margin-top: 120px;" class="h11" id="gkl">4. Safety and Protection</h1>
+        <div class="flex">
+            <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">1. Emergency stop button</p>
+                    <img src="pc31.jpg"/>
+                    <p class="disc-cart">Stop refueling operations in the event of an emergency.</p>
+                </div>
+            </div>
+             <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">2. Firefighting System</p>
+                    <img src="pc32.jpg"/>
+                    <p class="disc-cart">Provide a fire extinguisher and appropriate safety equipment.</p>
+                </div>
+            </div>
+            <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">3. Protective barriers</p>
+                    <img src="pc33.jpg"/>
+                    <p class="disc-cart">Protecting sensitive equipment from vehicle collisions.</p>
+                </div>
+            </div>
+             <div class="pc1">
+                <div class="pc2">
+                    <p class="titre-cart">4. Ventilation System</p>
+                    <img src="pc34.jpg"/>
+                    <p class="disc-cart">Provide adequate ventilation for equipment and technical components.</p>
+                </div>
+            </div>
+        </div>
+         <h1 style="margin-top: 120px;" class="h11" id="mno">5. The Premier Advertising Site</h1>
+         <div class="pc3">
+            <div class="pc4">
+                <img src="pc41.jpeg"/>
+                <p class="disc-cart2";">The Specialized Institute of Applied Technology (ISTA) in Ait Melloul serves as the primary pilot site for the SKRILEX model, given the constant daily movement of students, administrative staff, and educators—a dynamic that creates a practical need for rapid refueling and the charging of electric bicycles and vehicles, all within a single location.</p>
+            </div>
+        </div>
+        <div class="pc3">
+            <div class="pc4" style="padding-top: 50px; margin-top: 50px;">
+                <img src="pc42.jpeg"/ style="height: 250px;">
+                <p class="disc-cart2"">Rationale for the Second Site (Why We Chose This Location for the Launch)We chose to launch from this site because it provides a realistic and secure testing environment for performance evaluation—specifically, measuring the efficiency of the solar panels within the climate of Ait Melloul, and verifying safety systems and traffic flow in a fully occupied parking area—before scaling the project and expanding it into the broader urban and regional landscape.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="part4">
+            <div class="part4-h1">
+                <h1>SKRILEX</h1>
+            </div>
+            <div class="part4-img">
+                <img src="sk.webp"/>
+            </div>
+            <div class="part4-p">
+                <p>© 2026 SKRILEX. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+     <a href="#" class="top-btn">↑</a>
+</body>
+</html>
