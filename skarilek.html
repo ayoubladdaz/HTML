@@ -7,8 +7,7 @@
     <title>SKRILEX.com</title>
     <style type="text/css">
         header{
-            background: linear-gradient(0deg, #9FB3A6 0%, #233329 38%, #6D8F6B 100%);
-
+            background: linear-gradient(60deg, #9FB3A6 0%, #233329 38%, #6D8F6B 100%);
             border-radius: 0 0 20px 20px;
             color: #E8F1EC;
         }
@@ -22,6 +21,7 @@
             align-items: center;
             padding: 15px 50px;
             flex-wrap: wrap;
+            
         }
         #logo{
             display: flex;
@@ -107,7 +107,7 @@
         main{
             background-color: #E3ECE6;
             border-radius: 0 0 20px 20px;
-            padding: 120px 40px;
+            padding: 60px 40px;
             
         }
         .pc2 img{
@@ -243,43 +243,99 @@
             color: #ffffff;
             transform: translateY(-4px);
         }
-         .pc4 img{
-            width: 300px;
-            border: 1px solid black;
-            box-shadow: 4px 4px 5px 5px gray;
-            border-radius: 20px;
-        }
-        .pc4{
+         .pc4 {
             display: flex;
             align-items: center;
-            border: 1px solid black;
-            padding: 10px 0 30px 20px;
+            gap: 30px;
+            padding: 25px;
+            border: 1px solid #20442F;
             border-radius: 20px;
-            box-shadow: 4px 4px 5px 5px rgb(86, 87, 86);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+            flex-wrap: wrap;
         }
-        .pc4 p{
-            font-size: 25px;
-            width: 1430px;
-            text-align: center;
-            padding-left: 50px;
-            font-family: Verdana, Geneva, Tahoma, sans-serif;
-            opacity: 0.8;
+
+        .pc4 img {
+            width: 100%;
+            max-width: 300px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 16px;
+        }
+
+        .pc4 p {
+            flex: 1;
+            min-width: 260px;
+            font-size: 20px;
+            text-align: left;
+            padding-left: 0;
             font-family: 'Cairo', sans-serif;
             line-height: 1.75;
-        }
-        html {
-            scroll-behavior: smooth;
+            margin: 0;
         }
         .disc-cart2{
             width: 100px;
         }
+        html {
+            scroll-behavior: smooth;
+        }
+        .stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    margin-top: -35px;
+        }
+
+        .stat-box {
+        background: #ffffff;
+            border: 2px solid rgba(32, 68, 47, 0.2);
+            border-bottom: 4px solid rgb(111, 182, 4);
+            border-radius: 16px;
+            overflow: hidden;
+            padding: 20px 40px;
+            text-align: center;
+            min-width: 180px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .stat-box h2 {
+            margin: 0;
+            font-size: 36px;
+            color: #20442F;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .stat-box p {
+            margin: 5px 0 0;
+            color: #4b5563;
+            font-family: 'Cairo', sans-serif;
+        }
+        a:focus,
+        button:focus{
+        outline: 5px solid rgb(111, 182, 4);
+        outline-offset: 5px;
+        }
+        @keyframes Ayoub {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(111, 182, 4, 0.45), 20px 18px 36px rgba(32, 68, 47, 0.28);
+            }
+            50% {
+                box-shadow: 0 0 22px 6px rgba(111, 182, 4, 0.35), 0 20px 40px red;
+            }
+        }
+        main .pc1:hover {
+            transform: translateY(-10px);
+            border-color: rgb(111, 182, 4);
+            animation: Ayoub 1.6s ease-in-out infinite;
+        }
     </style>
 </head>
 <body>
-     <header>
+    <header>
         <div id="lm3lomat">
             <div id="logo">
-            <img src="sk.webp"/>
+                <img src="sk.webp"/>
             </div>
             <div id="links">
                 <a href="#abc">Energy & Fuel</a>
@@ -303,14 +359,30 @@
             </div>
         </div>
     </header>
+                                        <!---------------------------------- Stats Bar: 3-in-1, Solar, 24/7 ------------------------------> 
+    <section class="stats">                     
+        <div class="stat-box">
+            <h2>3-in-1</h2>
+            <p>Diesel, SP &amp; EV</p>
+        </div>
+        <div class="stat-box">
+            <h2>100%</h2>
+            <p>Solar Ready</p>
+        </div>
+        <div class="stat-box">
+            <h2>24/7</h2>
+            <p>Automated Service</p>
+        </div>
+    </section>
     <main>
-        <h1 class="h11" id="abc">1. Energy and fuel supply services</h1>
+                                        <!----------------------------- Section 1: Energy & Fuel -------------------------------------------->
+        <h1 class="h11" id="abc">1. Energy and fuel supply services</h1>   
         <div class="flex">
             <div class="pc1">
                 <div class="pc2">
                     <p class="titre-cart">1.Refueling Fuel</p>
                     <img src="pc1.jpg"/>
-                    <p class="disc-cart"> supply for vehicles and motorcycles is provided via two independent pumps.</p>
+                    <p class="disc-cart">Single multi-energy pump combining diesel, unleaded fuel (SP), and electric vehicle charging in one unit.</p>
                 </div>
             </div>
              <div class="pc1">
@@ -324,10 +396,11 @@
                 <div class="pc2">
                     <p class="titre-cart">3. Electric Vehicle Charging</p>
                     <img src="pc3.jpg"/>
-                    <p class="disc-cart">The possibility of providing a charging point for electric vehicles, should this be incorporated into the final design.</p>
+                    <p class="disc-cart">Integrated fast-charging point for electric vehicles within the main unit.</p>
                 </div>
             </div>
         </div>
+                                         <!----------------------------- Section 2: Digital Services ------------------------------------------->
         <h1 style="margin-top: 120px;" class="h11" id="def">2. Digital and Automated Services</h1>
         <div class="flex">
             <div class="pc1">
@@ -359,6 +432,7 @@
                 </div>
             </div>
         </div>
+                                        <!------------------------------------ Section 3: Sustainability ----------------------------------------------->
         <h1 style="margin-top: 120px;" class="h11" id="jhi">3. Renewable Energy and Sustainability</h1>
         <div class="flex">
             <div class="pc1">
@@ -383,10 +457,11 @@
                 </div>
             </div>
         </div>
+                                        <!---------------------------------- Section 4: Safety --------------------------------------------->
         <h1 style="margin-top: 120px;" class="h11" id="gkl">4. Safety and Protection</h1>
         <div class="flex">
             <div class="pc1">
-                <div class="pc2">
+                <div class="pc2" >
                     <p class="titre-cart">1. Emergency stop button</p>
                     <img src="pc31.jpg"/>
                     <p class="disc-cart">Stop refueling operations in the event of an emergency.</p>
@@ -414,17 +489,18 @@
                 </div>
             </div>
         </div>
+                             <!------------------------------------------- Section 5: Pilot Sites (ISTA Ait Melloul) ------------------------------------------------------>
          <h1 style="margin-top: 120px;" class="h11" id="mno">5. The Premier Advertising Site</h1>
          <div class="pc3">
             <div class="pc4">
                 <img src="pc41.jpeg"/>
-                <p class="disc-cart2";">The Specialized Institute of Applied Technology (ISTA) in Ait Melloul serves as the primary pilot site for the SKRILEX model, given the constant daily movement of students, administrative staff, and educators—a dynamic that creates a practical need for rapid refueling and the charging of electric bicycles and vehicles, all within a single location.</p>
+                <p class="disc-cart2">The Specialized Institute of Applied Technology (ISTA) in Ait Melloul serves as the primary pilot site for the SKRILEX model, given the constant daily movement of students, administrative staff, and educators—a dynamic that creates a practical need for rapid refueling and the charging of electric bicycles and vehicles, all within a single location.</p>
             </div>
         </div>
         <div class="pc3">
             <div class="pc4" style="padding-top: 50px; margin-top: 50px;">
-                <img src="pc42.jpeg"/ style="height: 250px;">
-                <p class="disc-cart2"">Rationale for the Second Site (Why We Chose This Location for the Launch)We chose to launch from this site because it provides a realistic and secure testing environment for performance evaluation—specifically, measuring the efficiency of the solar panels within the climate of Ait Melloul, and verifying safety systems and traffic flow in a fully occupied parking area—before scaling the project and expanding it into the broader urban and regional landscape.</p>
+                <img src="pc42.jpeg" style="height: 250px"/>
+                <p class="disc-cart2">Rationale for the Second Site (Why We Chose This Location for the Launch)We chose to launch from this site because it provides a realistic and secure testing environment for performance evaluation—specifically, measuring the efficiency of the solar panels within the climate of Ait Melloul, and verifying safety systems and traffic flow in a fully occupied parking area—before scaling the project and expanding it into the broader urban and regional landscape.</p>
             </div>
         </div>
     </main>
@@ -437,7 +513,7 @@
                 <img src="sk.webp"/>
             </div>
             <div class="part4-p">
-                <p>© 2026 SKRILEX. Tous droits réservés.</p>
+                <p>© 2026 SKRILEX. All rights reserved.</p>
             </div>
         </div>
     </footer>
